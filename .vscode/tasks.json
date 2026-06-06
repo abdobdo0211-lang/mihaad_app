@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Mihaad: run Windows",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        ".\\tools\\run_windows.ps1"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Mihaad: build Android debug",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        ".\\tools\\build_android_debug.ps1"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

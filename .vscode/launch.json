@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Mihaad Windows (ASCII path)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "C:\\mihaad_app",
+      "deviceId": "windows",
+      "toolArgs": [
+        "--dart-define=API_BASE_URL=http://localhost:5000/api"
+      ]
+    },
+    {
+      "name": "Mihaad Windows (Remote API)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "C:\\mihaad_app",
+      "deviceId": "windows",
+      "toolArgs": [
+        "--dart-define=API_BASE_URL=https://mihaad.madaarik-agancy.com/api"
+      ]
+    },
+    {
+      "name": "Mihaad Chrome",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "C:\\mihaad_app",
+      "deviceId": "chrome",
+      "toolArgs": [
+        "--dart-define=API_BASE_URL=http://localhost:5000/api"
+      ]
+    }
+  ]
+}
